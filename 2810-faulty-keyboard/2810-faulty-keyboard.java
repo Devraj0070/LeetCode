@@ -1,0 +1,14 @@
+class Solution {
+    public String finalString(String s) {
+        String result = "";
+        for (int i = 0; i < s.length(); i++){
+            if (s.charAt(i) == 'i'){
+                result = new StringBuilder(result).reverse().toString();
+            }
+            else{
+                result = result + s.charAt(i);
+            }
+        }
+        return result;
+    }
+}
