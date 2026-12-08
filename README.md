@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/Devraj0070/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/Devraj0070/LeetCode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Devraj0070/LeetCode/tree/master/2769-find-the-maximum-achievable-number) |
+| [2843-count-symmetric-integers](https://github.com/Devraj0070/LeetCode/tree/master/2843-count-symmetric-integers) |
 | [2864-maximum-odd-binary-number](https://github.com/Devraj0070/LeetCode/tree/master/2864-maximum-odd-binary-number) |
 | [3099-harshad-number](https://github.com/Devraj0070/LeetCode/tree/master/3099-harshad-number) |
 ## Divide and Conquer
@@ -113,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Devraj0070/LeetCode/tree/master/2185-counting-words-with-a-given-prefix) |
+## Enumeration
+|  |
+| ------- |
+| [2843-count-symmetric-integers](https://github.com/Devraj0070/LeetCode/tree/master/2843-count-symmetric-integers) |
 <!---LeetCode Topics End-->
