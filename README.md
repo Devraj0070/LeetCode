@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/Devraj0070/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/Devraj0070/LeetCode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Devraj0070/LeetCode/tree/master/2769-find-the-maximum-achievable-number) |
+| [3099-harshad-number](https://github.com/Devraj0070/LeetCode/tree/master/3099-harshad-number) |
 ## Divide and Conquer
 |  |
 | ------- |
