@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Devraj0070/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0412-fizz-buzz](https://github.com/Devraj0070/LeetCode/tree/master/0412-fizz-buzz) |
+| [0500-keyboard-row](https://github.com/Devraj0070/LeetCode/tree/master/0500-keyboard-row) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Devraj0070/LeetCode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2810-faulty-keyboard](https://github.com/Devraj0070/LeetCode/tree/master/2810-faulty-keyboard) |
 | [2864-maximum-odd-binary-number](https://github.com/Devraj0070/LeetCode/tree/master/2864-maximum-odd-binary-number) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Devraj0070/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0396-rotate-function](https://github.com/Devraj0070/LeetCode/tree/master/0396-rotate-function) |
 | [0485-max-consecutive-ones](https://github.com/Devraj0070/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0500-keyboard-row](https://github.com/Devraj0070/LeetCode/tree/master/0500-keyboard-row) |
 | [0832-flipping-an-image](https://github.com/Devraj0070/LeetCode/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Devraj0070/LeetCode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Devraj0070/LeetCode/tree/master/0867-transpose-matrix) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Devraj0070/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0500-keyboard-row](https://github.com/Devraj0070/LeetCode/tree/master/0500-keyboard-row) |
 ## Binary Search
 |  |
 | ------- |
